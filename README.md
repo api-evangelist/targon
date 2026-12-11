@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Targon is a decentralized AI inference platform operated as Bittensor Subnet 4 by Manifold Labs. It serves popular open models through an OpenAI-compatible REST API at https://api.targon.com/v1, where a marketplace of miners runs the inference and validators verify responses, giving developers chat, completions, image, and search endpoints over confidential, decentralized compute.
+Targon provides on-demand GPU virtual machines and bare‑metal servers for AI model training and inference, featuring confidential computing to protect data. Its platform offers an OpenAI‑compatible REST API at https://api.targon.com/v1, enabling developers to access chat, completions, image generation, and search capabilities through a decentralized network of miners and validators that ensure secure, scalable compute for enterprise workloads.
 
 **Areas:** Artificial Intelligence · LLM · Inference · Decentralized · Bittensor
 
@@ -102,6 +102,28 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Targon Agentic Access](https://apis.io/agentic-access/targon/targon-agentic-access/)
 
+#### JSON Schema (11)
+
+The data models the API reads and writes.
+
+- [ChatCompletionChunk](https://apis.io/schemas/targon/targon-chat-completion-chunk/)
+- [CreateChatCompletionRequest](https://apis.io/schemas/targon/targon-create-chat-completion-request/)
+- [CreateChatCompletionResponse](https://apis.io/schemas/targon/targon-create-chat-completion-response/)
+- [CreateCompletionRequest](https://apis.io/schemas/targon/targon-create-completion-request/)
+- [CreateCompletionResponse](https://apis.io/schemas/targon/targon-create-completion-response/)
+- [CreateImageRequest](https://apis.io/schemas/targon/targon-create-image-request/)
+- [CreateSearchRequest](https://apis.io/schemas/targon/targon-create-search-request/)
+- [ImagesResponse](https://apis.io/schemas/targon/targon-images-response/)
+- [ListModelsResponse](https://apis.io/schemas/targon/targon-list-models-response/)
+- [Model](https://apis.io/schemas/targon/targon-model/)
+- [SearchResponse](https://apis.io/schemas/targon/targon-search-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Targon Context](https://apis.io/jsonld/targon/targon-context/)
+
 #### Collections (6)
 
 Postman and Open Collection request collections.
@@ -113,11 +135,12 @@ Postman and Open Collection request collections.
 - [Targon Chat Models API](https://apis.io/collections/targon/open-targon-models-api/)
 - [Targon Chat Search API](https://apis.io/collections/targon/open-targon-search-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Targon — asyncapi rules](https://apis.io/rules/targon/targon-asyncapi-spectral-rules/)
+- [Targon API Rules](https://apis.io/rules/targon/targon-rules/)
 
 #### Security (2)
 
@@ -150,22 +173,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://targon.com)
 - [Documentation](https://docs.targon.com)
+- [Getting started](https://docs.targon.com/sdk/getting-started)
+- [Terms of service](https://targon.com/terms)
+- [Privacy policy](https://targon.com/privacy)
 - [GitHub](https://github.com/manifold-inc)
 
 ## API Evangelist rating
 
-**Kin Score 29.3** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 28.9** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 57.9 |
+| Contract quality | 59.9 |
 | Contract governance | 11.4 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 19.0** — agent-aware
+**Agent readiness 29.6** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -175,10 +201,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -188,8 +214,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/targon/](https://apis.io/providers/targon/).
 
